@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jadwal Pelajaran Kelas XI BR3</title>
+<style>
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f8bbd0; /* Warna background pink muda */
+}
+.container {
+  width: 90%;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #ff99cc, #ffcc80); /* Gradasi warna pink ke orange */
+  padding: 10px;
+  border-radius: 10px;
+}
+.logo {
+  width: 70px; /* Lebar logo */
+  height: 70px; /* Tinggi logo */
+  margin-right: 10px;
+}
+.header h2 {
+  color: #fff; /* Warna teks putih */
+  margin: 0;
+}
+.tahun-ajaran {
+  color: #fff; /* Warna teks putih */
+  font-weight: bold;
+}
+.tab-buttons {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+.tab-button {
+  padding: 8px 16px;
+  margin-right: 5px;
+  border: 1px solid #e91e63;
+  background-color:rgb(247, 247, 247);
+  color: #e91e63;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+.tab-button:hover {
+  background-color: #ff0080;
+  color: white;
+}
+.tab-button.active {
+  background-color: #ff0080;
+  color: white;
+}
+.tab-content {
+  display: none;
+}
+.tab-content.active {
+  display: block;
+}
+/* Style untuk tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid #000000;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: rgb(237, 128, 192);
+  color: #333;
+}
+/* Style alternatif untuk baris ganjil */
+tr:nth-child(odd) {
+  background-color: #fffafa;
+}
+/* Style untuk break time */
+.break-time {
+  text-align: center;
+  font-style: italic;
+  color: rgb(246, 7, 110);
+}
+/* Style untuk placeholder foto */
+.foto-guru {
+  width: 100px;
+  height: 100px;
+  border: 1px dashed #ff73c9;
+  text-align: center;
+  line-height: 50px;
+  font-size: 10px;
+  color: #e131a9;
+  margin: 0 auto;
+}
+/* Style untuk footer */
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #ff73c9;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <div>
+      <img src="hm-removebg-preview.png" alt="Logo Sekolah" class="logo" width="100" height="100">
+      <h2>Jadwal Pelajaran Kelas XI BR3</h2>
+    </div>
+    <div class="tahun-ajaran">Tahun Ajaran 2025/2026</div>
+  </div>
+
+  <div class="tab-buttons">
+    <button class="tab-button" onclick="openTab('senin')">Senin</button>
+    <button class="tab-button" onclick="openTab('selasa')">Selasa</button>
+    <button class="tab-button" onclick="openTab('rabu')">Rabu</button>
+    <button class="tab-button" onclick="openTab('kamis')">Kamis</button>
+    <button class="tab-button" onclick="openTab('jumat')">Jumat</button>
+  </div>
+
+  <div id="senin" class="tab-content active">
+    <h3>Senin</h3>
+    <table>
+      <tr>
+        <th>Jam ke</th>
+        <th>Mata Pelajaran</th>
+        <th>Guru Mata Pelajaran</th>
+      </tr>
+      <tr>
+       <tr>
+    <td>1<br>7:15-7:55<br>2<br>7:55-8:35<br>3<br>8:35-9:15</td>
+    <td>Sejarah Indonesia</td>
+    <td>
+        <img src="yosefina.jpeg" alt="Foto Guru" width="100" height="100" class="foto-guru"><br>Yosefina Hati Seran, S.Pd
+        <a href="https://wa.me/681237096864?text=Halo%20Ibu%20Yosefina,%20saya%20ingin%20bertanya." target="_blank">
+            <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+    </td>
+</tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>9:15-10:05</td>
+      </tr>
+      <tr>
+    <td>4<br>10:05-10:45</td>
+    <td>PPKn</td>
+    <td>
+       <img src="apryanto.jpeg" alt="Foto Guru" class="foto-guru"><br>Apryanto Djita, S.Pd.Gr
+        <a href="https://wa.me/685253751065?text=Halo%20pak%20Apryanto,%20saya%20ingin%20bertanya." target="_blank">
+            <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+    </td>
+</tr>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>12:05-12:35</td>
+      </tr>
+      <tr>
+        <td>7<br>12:35-13:15<br>8<br>13:15-13:55<br>9<br>13:55-14:35<br>10<br>14:35-15:15</td>
+        <td>Kons.BR.2(Administrasi Transaksi)</td>
+        <td>
+        <img src="mardjozias.jpeg" alt="Foto Guru" class="foto-guru"><br>Mardjozias D.Zacharias, S.pd
+        <a href="https://wa.me/685238003340?text=Halo%20pak%20Mardjozias,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="selasa" class="tab-content">
+    <h3>Selasa</h3>
+    <table>
+      <tr>
+        <th>Jam ke</th>
+        <th>Mata Pelajaran</th>
+        <th>Guru Mata Pelajaran</th>
+      </tr>
+      <tr>
+        <td>1<br>7:15-7:55<br>2<br>7:55-8:35<br>3<br>8:35-9:15</td>
+        <td>Kreatifitas,Inovasi dan Kewirausahaan</td>
+        <td>
+        <img src="sunu.jpeg" alt="Foto Guru" class="foto-guru"><br>Sunu Dwi Nugrohowati,S.Tr.M
+        <a href="https://wa.me/682247946859?text=Halo%20ibuk%20Sunu Dwi,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>9:15-10:05</td>
+      </tr>
+      <tr>
+        <td>4<br>10:05-10:45</td>
+        <td>Kreatifitas,Inovasi dan Kewirausahaan</td>
+        <td>
+        <img src="sunu.jpeg" alt="Foto Guru" class="foto-guru"><br>Sunu Dwi Nugrohowati,S.Tr.M
+        <a ref="https://wa.me/682247946859?text=Halo%20ibuk%20Sunu Dwi,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+      <tr>
+        <td>5<br>10:45-11:25<br>6<br>11:25-12:05</td>
+        <td>PJOK</td>
+        <td>
+        <img src="marsen.jpeg" alt="Foto Guru" class="foto-guru"><br>Marsen E.A Punuf,s.pd
+       <a ref="https://wa.me/681237988571?text=Halo%20Pak%20Marsen,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+       </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>12:05-12:35</td>
+      </tr>
+      <tr>
+        <td>7<br>12:35-13:15<br>8<br>13:15-13:55<br>9<br>13:55-14:35<br>10<br>14:35-15:15</td>
+        <td>Matematika</td>
+        <td>
+        <img src="diana.jpeg" alt="Foto Guru" class="foto-guru"><br>Diana Bathu S.pd
+       <a ref="https://wa.me/681237988571?text=Halo%20%ibu%20Punuf,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+       </a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="rabu" class="tab-content">
+    <h3>Rabu</h3>
+    <table>
+      <tr>
+        <th>Jam ke</th>
+        <th>Mata Pelajaran</th>
+        <th>Guru Mata Pelajaran</th>
+      </tr>
+      <tr>
+        <td>1<br>7:15-7:55<br>2<br>7:55-8:35<br>3<br>8:35-9:15</td>
+        <td>Kons.BR.1(pengelolaan bistel)</td>
+        <td>
+        <img src="arnoldus.jpeg" alt="Foto Guru" class="foto-guru"><br>Dr.Arnoldus Asan Meak,SE.M.M
+       <a ref="https://wa.me/681237988571?text=Halo%20Pak%20Arnoldus,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+       </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>9:15-10:05</td>
+      </tr>
+      <tr>
+        <td>4<br>10:05-10:45</td>
+        <td>Aplikasi Komputer&Sosmed Analysis</td>
+        <td>
+        <img src="herniati.jpeg" alt="Foto Guru" class="foto-guru"><br>Herniati Polo Padang S.pd
+         <a href="https://wa.me/681237315903?text=Halo%20ibu%20Herniati,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>5<br>10:45-11:25<br>6<br>11:25-12:05</td>
+        <td>Aplikasi Komputer&Sosmed Analysis</td>
+        <td>
+        <img src="herniati.jpeg" alt="Foto Guru" class="foto-guru"><br>Herniati Polo Padang S.pd
+        <a href="https://wa.me/681237315903?text=Halo%20ibu%20Herniati,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>12:05-12:35</td>
+      </tr>
+      <tr>
+        <td>7<br>12:35-13:15<br>8<br>13:15-13:55<br>9<br>13:55-14:35<br>10<br>14:35-15:15</td>
+        <td>Kons.BR.1(pengelolaan bistel)</td>
+        <td>
+        <img src="arnoldus.jpeg" alt="Foto Guru" class="foto-guru"><br>Dr.Arnoldus Asan Meak,SE.M.M
+       <a ref="https://wa.me/681237988571?text=Halo%20Pak%20Arnoldus,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+       </a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="kamis" class="tab-content">
+    <h3>Kamis</h3>
+    <table>
+      <tr>
+        <th>Jam ke</th>
+        <th>Mata Pelajaran</th>
+        <th>Guru Mata Pelajaran</th>
+      </tr>
+      <tr>
+        <td>1<br>7:15-7:55<br>2<br>7:55-8:35<br>3<br>8:35-9:15</td>
+        <td>Bahasa Inggris</td>
+        <td>
+        <img src="laki.jpeg" alt="Foto Guru" class="foto-guru"><br>Yopetrus Liku s.pd,M.M
+         <a href="https://wa.me/682145230234?text=Halo%20pak%20Yopetrus,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>9:15-10:05</td>
+      </tr>
+      <tr>
+        <td>4<br>10:05-10:45</td>
+        <td>Bahasa Inggris</td>
+        <td>
+        <img src="laki.jpeg" alt="Foto Guru" class="foto-guru"><br>Yopetrus Liku s.pd,M.M
+         <a href="https://wa.me/682145230234?text=Halo%20pak%20Yopetrus,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>5<br>10:45-11:25<br>6<br>11:25-12:05</td>
+        <td>Bahasa Indonesia</td>
+        <td>
+        <img src="amborsia.jpeg" alt="Foto Guru" class="foto-guru"><br>Amborsia surat, S.pd
+         <a href="https://wa.me/681339091235?text=Halo%20ibuk%20Amborsia,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>12:05-12:35</td>
+      </tr>
+      <tr>
+        <td>7<br>12:35-13:15<br>8<br>13:15-13:55<br>9<br>13:55-14:35<br>10<br>14:35-15:15</td>
+        <td>Pendidikan Agama dan Budi Pekerti</td>
+        <td>
+        <img src="amborsia.jpeg" alt="foto guru" class="foto-guru"><br>Amborsia surat, S.pd
+        <a href="https://wa.me/681339091235?text=Halo%20ibuk%20Amborsia,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+          </a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div id="jumat" class="tab-content">
+    <h3>Jumat</h3>
+    <table>
+      <tr>
+        <th>Jam ke</th>
+        <th>Mata Pelajaran</th>
+        <th>Guru Mata Pelajaran</th>
+      </tr>
+      <tr>
+        <td>1<br>7:15-7:55<br>2<br>7:55-8:35<br>3<br>8:35-9:15</td>
+        <td>Kons.BR.3(penataan produk)</td>
+        <td>
+        <img src="emertina.jpeg" alt="Foto Guru" class="foto-guru"><br>Emerentiana Berek s.pd
+        <a href="https://wa.me/682144893733?text=Halo%20ibuk%20Emerentiana,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="break-time">Break Time<br>9:15-10:05</td>
+      </tr>
+      <tr>
+        <td>4<br>10:05-10:45</td>
+        <td>Kons.BR.3(penataan produk)</td>
+        <td>
+        <img src="emertina.jpeg" alt="foto guru" class="foto-guru"><br>Emerentiana Berek s.pd
+        <a href="https://wa.me/682144893733?text=Halo%20ibuk%20Emerentiana,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+      <tr>
+        <td>5<br>10:45-11:25<br>6<br>11:25-12:05</td>
+        <td>Kons.BR.3(penataan produk)</td>
+        <td>
+        <img src="emertina.jpeg" alt="Foto Guru" class="foto-guru"><br>Emerentiana Berek s.pd
+        <a href="https://wa.me/682144893733?text=Halo%20ibuk%20Emerentiana,%20saya%20ingin%20bertanya." target="_blank">
+          <img src="wa.png" alt="WhatsApp" width="30">
+        </a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="footer">TJKT-SMKN 1 KUPANG@2025</div>
+
+  <script>
+    function openTab(tabName) {
+      var i, tabContent, tabButtons;
+      tabContent = document.getElementsByClassName("tab-content");
+      for (i = 0; i < tabContent.length; i++) {
+        tabContent[i].style.display = "none";
+      }
+      tabButtons = document.getElementsByClassName("tab-button");
+      for (i = 0; i < tabButtons.length; i++) {
+        tabButtons[i].className = tabButtons[i].className.replace(" active", "");
+      }
+      document.getElementById(tabName).style.display = "block";
+      document.getElementById(tabName).classList.add("active");
+      event.currentTarget.className += " active";
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+      openTab('senin');
+    });
+  </script>
+
+</div>
+
+</body>
+</html>
